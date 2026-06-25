@@ -1,0 +1,14 @@
+dispositivo : {celular, movimento}
+dispositivo : {higrometro, umidade}
+dispositivo : {lampada, potenciaLampada}
+dispositivo : {umidificador, potenciaUmidificador}
+dispositivo : {Monitor}
+set potenciaLampada = 100.
+se umidade < 40 entao {
+enviar alerta ("Ar seco detectado") Monitor.
+se verificar(umidificador) == 0 entao {
+ligar umidificador.
+set potenciaUmidificador = 100.
+}
+}
+se movimento == True entao ligar lampada senao desligar lampada.

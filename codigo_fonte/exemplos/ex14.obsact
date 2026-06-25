@@ -1,0 +1,5 @@
+dispositivo : {movimento}
+dispositivo : {luz}
+dispositivo : {temperatura}
+dispositivo : {lampada}
+se movimento == True && luz < 100 && temperatura > 20 entao ligar lampada.

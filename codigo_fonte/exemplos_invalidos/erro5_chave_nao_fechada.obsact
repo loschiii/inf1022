@@ -1,0 +1,5 @@
+dispositivo : {temperatura}
+dispositivo : {ventilador}
+se temperatura > 30 entao {
+set x = 1.
+ligar ventilador.

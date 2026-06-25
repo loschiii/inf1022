@@ -1,0 +1,6 @@
+__pycache__/
+parser.out
+parsetab.py
+exemplos/*.py
+*.pyc
+.DS_Store

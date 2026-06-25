@@ -1,0 +1,5 @@
+dispositivo : {temperatura}
+dispositivo : {Monitor}
+dispositivo : {Celular}
+set temperatura = 40.
+se temperatura > 35 entao enviar alerta ("Temperatura alta: ", temperatura) para todos : Monitor, Celular.

@@ -1,0 +1,3 @@
+dispositivo : {pressao}
+dispositivo : {valvula}
+se pressao >= 80 entao desligar valvula.

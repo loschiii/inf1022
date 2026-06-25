@@ -1,0 +1,3 @@
+dispositivo : {estado}
+dispositivo : {lampada}
+se estado != 1 entao ligar lampada.

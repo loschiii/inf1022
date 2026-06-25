@@ -1,0 +1,3 @@
+dispositivo : {bateria}
+dispositivo : {Celular}
+se bateria <= 20 entao enviar alerta ("Bateria fraca") Celular.

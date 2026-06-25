@@ -1,0 +1,3 @@
+dispositivo : {ventilador}
+set estado_atual = verificar(ventilador).
+se estado_atual == 1 entao desligar ventilador senao ligar ventilador.

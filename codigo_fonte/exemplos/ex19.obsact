@@ -1,0 +1,11 @@
+dispositivo : {temperatura}
+dispositivo : {ventilador, potencia}
+dispositivo : {Monitor}
+se temperatura > 30 entao {
+ligar ventilador.
+set potencia = 100.
+enviar alerta ("Temperatura alta") Monitor.
+} senao {
+desligar ventilador.
+set potencia = 0.
+}
